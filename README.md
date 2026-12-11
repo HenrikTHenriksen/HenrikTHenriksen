@@ -20,12 +20,6 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,linux,bash,git,mysql,vscode&perline=9" alt="Tech stack">
 </p>
 
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HenrikTHenriksen&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenrikTHenriksen&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HenrikTHenriksen/HenrikTHenriksen/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake">
